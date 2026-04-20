@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="eS">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTRO - ORURO TECH</title>
+</head>
+<body>
+    <header>
+        <h1>Torneo intercolegial oruro tech</h1>
+        <p>demuestra tus habilidades en programacion y robotica</p>
+        <nav>
+            <a href="#ejercicio2.html">volver al Inicio</a>
+        </nav>
+    </header>
+    <main>
+<section>
+    <article>
+<h2>
+    formulario oficial de inscripcion </h2>
+    <p>lee el <a href="#reglamento.pdf" target="_blank">rglamento oficial</a> antes de llenar tus datos </p>
+    <p>los campos con <mark>(*)</mark>son obligatorios </p>
+<form action="#" method="get">
+    <br>
+    <fieldset>
+    <legend>datos personales del estudiante</legend>
+
+        <label for="nombre">nombre completo (*):</label><br>
+        <input type="text" id="NOMBRE" name="NOMBRE" placeholder="ESCRIBA SU NAME" required> <BR></BR>
+        <label for="correo">correo electronico (*):</label><br>
+<input type="email" id="correo" name="correo" placeholder="ecriba su correo electronico" required> <BR></BR>
+<label for="edad">edad</label><br>
+<input type="number" id="edad" name="edad" min="12" max="18" placeholder="15" required>
+<BR></BR>
+    </fieldset>
+    <fieldset>
+        <legend>detalles del proyecto y equipo</legend>
+<label for="categoria">selacciona la categoria de tu robot</label><br>
+<select name="categorias" id="categorias">
+<option value="linea">seguidor de line</option>
+<option value="sumo">sumo bot</option>
+<option value="brazo">brazo robotico</option>
+</select><BR></BR>
+<label>eres el capitan del equipo (*):</label>
+<input type="radio" name="capitan" value="si" required>
+<input type="radio"name="capitan" value="no">
+<BR></BR>
+<label>marca las herramientas qu usaras</label><br>
+<input type="checkbox"name="herramienta" value="html"><br>
+<input type="checkbox"name="herramienta"value="arduino"><br>
+<input type="checkbox" name="herramienta" value="python"><br>
+<BR></BR>
+<label for="motivacion">describe brevemente tu proyecto (*)</label><br>
+<textarea name="motivacion" id="motivacion" cols="50" rows="4" placeholder="mi robort conciste en....."required></textarea>
+    </fieldset>
+    <br> 
+<button type="submit"><strong>enviar inscripcion</strong> </button>
+    <buttont type="reset">limpiar datos </buttont>
+     </form>
+    </article>
+</section>
+    </main>
+    <br>
+<footer>
+    <address>
+dudas o consultas n la direccion del colegio. <br>
+desarollado po el cuarso 5to A sistemas informaticos.
+    </address>
+</footer>
+</body>
+</html>
